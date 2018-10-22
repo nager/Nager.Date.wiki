@@ -3,7 +3,7 @@ If a country is not supported, it will be considered having no public holidays a
 
 #### Europe
 ---
-| Country | Code | Holidays (43/52) | Weekends (32/52)|
+| Country | Code | Holidays (47/52) | Weekends (32/52)|
 | --- | :---: | :---: | :---: |
 | Åland Islands | AX | <ul><li>[x] </li></ul> | <ul><li>[ ] </li></ul> |
 | Albania | AL | <ul><li>[ ] </li></ul> | <ul><li>[x] </li></ul> |
@@ -31,10 +31,10 @@ If a country is not supported, it will be considered having no public holidays a
 | Isle of Man | IM | <ul><li>[x] </li></ul> | <ul><li>[ ] </li></ul> |
 | Italy | IT | <ul><li>[x] </li></ul> | <ul><li>[x] </li></ul> |
 | Jersey | JE | <ul><li>[x] </li></ul> | <ul><li>[ ] </li></ul> |
-| Latvia | LV | <ul><li>[ ] </li></ul> | <ul><li>[x] </li></ul> |
-| Liechtenstein | LI | <ul><li>[ ] </li></ul> | <ul><li>[ ] </li></ul> |
-| Lithuania | LT | <ul><li>[ ] </li></ul> | <ul><li>[x] </li></ul> |
-| Luxembourg | LU | <ul><li>[ ] </li></ul> | <ul><li>[ ] </li></ul> |
+| Latvia | LV | <ul><li>[x] </li></ul> | <ul><li>[x] </li></ul> |
+| Liechtenstein | LI | <ul><li>[x] </li></ul> | <ul><li>[ ] </li></ul> |
+| Lithuania | LT | <ul><li>[x] </li></ul> | <ul><li>[x] </li></ul> |
+| Luxembourg | LU | <ul><li>[x] </li></ul> | <ul><li>[ ] </li></ul> |
 | Macedonia (the former Yugoslav Republic of) | MK | <ul><li>[x] </li></ul> | <ul><li>[ ] </li></ul> |
 | Malta | MT | <ul><li>[x] </li></ul> | <ul><li>[x] </li></ul> |
 | Moldova (Republic of) | MD | <ul><li>[x] </li></ul> | <ul><li>[ ] </li></ul> |
@@ -188,7 +188,7 @@ If a country is not supported, it will be considered having no public holidays a
 
 #### Africa
 ---
-| Country | Code | Holidays (9/58) | Weekends (36/58)|
+| Country | Code | Holidays (10/58) | Weekends (36/58)|
 | --- | :---: | :---: | :---: |
 | Algeria | DZ | <ul><li>[ ] </li></ul> | <ul><li>[x] </li></ul> |
 | Angola | AO | <ul><li>[ ] </li></ul> | <ul><li>[x] </li></ul> |
@@ -215,7 +215,7 @@ If a country is not supported, it will be considered having no public holidays a
 | Guinea | GN | <ul><li>[ ] </li></ul> | <ul><li>[ ] </li></ul> |
 | Guinea-Bissau | GW | <ul><li>[ ] </li></ul> | <ul><li>[ ] </li></ul> |
 | Kenya | KE | <ul><li>[ ] </li></ul> | <ul><li>[x] </li></ul> |
-| Lesotho | LS | <ul><li>[ ] </li></ul> | <ul><li>[x] </li></ul> |
+| Lesotho | LS | <ul><li>[x] </li></ul> | <ul><li>[x] </li></ul> |
 | Liberia | LR | <ul><li>[ ] </li></ul> | <ul><li>[ ] </li></ul> |
 | Libya | LY | <ul><li>[ ] </li></ul> | <ul><li>[x] </li></ul> |
 | Madagascar | MG | <ul><li>[x] </li></ul> | <ul><li>[x] </li></ul> |
