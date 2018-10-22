@@ -1,4 +1,4 @@
-Here is a list of all supported countries (based on [ISO_3166-1_alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2#Officially_assigned_code_elements) countries list).
+Here is a list of all supported countries (based on [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2#Officially_assigned_code_elements) countries list).
 If a country is not supported, it will be considered having no public holidays and using the universal weekend (saturday-sunday).
 
 #### Europe
