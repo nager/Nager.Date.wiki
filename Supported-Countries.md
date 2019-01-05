@@ -78,7 +78,7 @@ If a country is not supported, it will be considered having no public holidays a
 | Georgia | GE | <ul><li>[ ] </li></ul> | <ul><li>[ ] </li></ul> |
 | Hong Kong | HK | <ul><li>[ ] </li></ul> | <ul><li>[x] </li></ul> |
 | India | IN | <ul><li>[ ] </li></ul> | <ul><li>[ ] </li></ul> |
-| Indonesia | ID | <ul><li>[ ] </li></ul> | <ul><li>[x] </li></ul> |
+| Indonesia | ID | <ul><li>[x] </li></ul> | <ul><li>[x] </li></ul> |
 | Iran (Islamic Republic of) | IR | <ul><li>[ ] </li></ul> | <ul><li>[x] </li></ul> |
 | Iraq | IQ | <ul><li>[ ] </li></ul> | <ul><li>[x] </li></ul> |
 | Israel | IL | <ul><li>[ ] </li></ul> | <ul><li>[x] </li></ul> |
@@ -92,7 +92,7 @@ If a country is not supported, it will be considered having no public holidays a
 | Macao | MO | <ul><li>[ ] </li></ul> | <ul><li>[ ] </li></ul> |
 | Malaysia | MY | <ul><li>[ ] </li></ul> | <ul><li>[ ] </li></ul> |
 | Maldives | MV | <ul><li>[ ] </li></ul> | <ul><li>[x] </li></ul> |
-| Mongolia | MN | <ul><li>[ ] </li></ul> | <ul><li>[x] </li></ul> |
+| Mongolia | MN | <ul><li>[x] </li></ul> | <ul><li>[x] </li></ul> |
 | Myanmar | MM | <ul><li>[ ] </li></ul> | <ul><li>[ ] </li></ul> |
 | Nepal | NP | <ul><li>[ ] </li></ul> | <ul><li>[x] </li></ul> |
 | North Korea | KP | <ul><li>[ ] </li></ul> | <ul><li>[ ] </li></ul> |
@@ -113,7 +113,7 @@ If a country is not supported, it will be considered having no public holidays a
 | Turkmenistan | TM | <ul><li>[ ] </li></ul> | <ul><li>[ ] </li></ul> |
 | United Arab Emirates | AE | <ul><li>[ ] </li></ul> | <ul><li>[x] </li></ul> |
 | Uzbekistan | UZ | <ul><li>[ ] </li></ul> | <ul><li>[ ] </li></ul> |
-| Viet Nam | VN | <ul><li>[ ] </li></ul> | <ul><li>[x] </li></ul> |
+| Viet Nam | VN | <ul><li>[x] </li></ul> | <ul><li>[x] </li></ul> |
 | Yemen | YE | <ul><li>[ ] </li></ul> | <ul><li>[x] </li></ul> |
 
 #### North America
